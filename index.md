@@ -48,7 +48,6 @@ Third-Party Software Category Search/
 The AppImage entity search collects ten forum topics covering software failures, releases, and setup questions. Which problem states appear most frequently in this sample? Loading/startup and unclear/unspecified conditions each appear in four of the ten topics, making them the two most common classifications.
 
   
-  
 | sample_number | topic                                                                               | replies | views | tags                               | Named Entity 1 | Named Entity 2          | Named Entity 3 | Problem                      |
 |---------------|-------------------------------------------------------------------------------------|---------|-------|------------------------------------|----------------|-------------------------|----------------|------------------------------|
 | 1             | Newest AppImages added to DeLinuxCo repo                                            | 16      | 64    | appimage                           | Appimage       | DeLinuxCo               |                | Unclear / Unspecified        |
@@ -68,7 +67,6 @@ The AppImage entity search collects ten forum topics covering software failures,
 
 The entity-search table identifies software applications and four coded problem states. Which applications are associated with multiple problem states, and which are associated with only one? AppImage is associated with loading/startup, unclear/unspecified, and recognition/detection states. PCSX2, libicuuc.so.76, and libwebkit2gtk-4.0.so.37 are associated with loading/startup, while MuseScore is associated with incorrect output/behaviour.
 
-  
 
 ```
 Third-Party Software Entity Search/
