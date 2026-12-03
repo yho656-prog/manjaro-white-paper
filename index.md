@@ -1,11 +1,13 @@
 # -Loading/startup problems involving AppImage, PCSX2, and OpenShot 3.0 appear in six category-search topics, loading/startup and unspecified conditions each appear in four AppImage-search topics, and AppImage is associated with loading/startup, unclear/unspecified, and recognition/detection states in the entity search.
 
+
 The Manjaro Third-Party Software category search and AppImage entity search each provide ten ranked forum topics covering software issues and related discussions. Which software applications are associated with the most frequently reported problem states, and how do these relationships differ between the two samples? Loading/startup appears in six category-search topics, while loading/startup and unclear/unspecified conditions each appear in four entity-search topics. AppImage is associated with several problem states across both samples. Section 1 examines loading/startup problems in the category search, Section 2 identifies the most common problem states in the entity search, and Section 3 examines the relationships between named software and coded problem states.
 > *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 ---
+
 ## 1. AppImage and PCSX2 are associated with loading/startup, while AppImage, DeLinuxCo, and GoldenDict are associated with unclear/unspecified conditions in the AppImage-search sample.
 
-The category-search table contains ten Third-Party Software forum topics ranked by replies. Which problem states appear most frequently, and which applications are associated with them? Loading/startup is the most common coded state, appearing in six of the ten topics, including those naming AppImage, PCSX2, and OpenShot 3.0.
+The category-search table contains ten Third-Party Software forum topics ranked by replies. Which problem states occur most frequently across the ten category-search topics, and which applications are associated with them? Loading/startup is the most common coded state, appearing in six of the ten topics, including those naming AppImage, PCSX2, and OpenShot 3.0.
 
 
 | sample_number | topic                                                                        | replies | views | tags   | Named Entity 1  | Named Entity 2 | Named Entity 3 | Problem                           |
@@ -45,7 +47,7 @@ Third-Party Software Category Search/
 ---
 ## 2. AppImage and PCSX2 are associated with loading/startup, while AppImage, DeLinuxCo, and GoldenDict are associated with unclear/unspecified conditions in the AppImage-search sample.
 
-The AppImage entity search collects ten forum topics covering software failures, releases, and setup questions. Which problem states appear most frequently in this sample? Loading/startup and unclear/unspecified conditions each appear in four of the ten topics, making them the two most common classifications.
+The AppImage entity search collects ten forum topics covering software failures, releases, and setup questions. Which problem states appear most frequently across the ten topics returned by the AppImage search? Loading/startup and unclear/unspecified conditions each appear in four of the ten topics, making them the two most common classifications.
 
   
 | sample_number | topic                                                                               | replies | views | tags                               | Named Entity 1 | Named Entity 2          | Named Entity 3 | Problem                      |
@@ -65,7 +67,7 @@ The AppImage entity search collects ten forum topics covering software failures,
 ---
 ## 3. In the AppImage-search sample, AppImage is associated with loading/startup, unclear/unspecified, and recognition/detection states, while PCSX2 and shared libraries are associated with loading/startup.
 
-The entity-search table identifies software applications and four coded problem states. Which applications are associated with multiple problem states, and which are associated with only one? AppImage is associated with loading/startup, unclear/unspecified, and recognition/detection states. PCSX2, libicuuc.so.76, and libwebkit2gtk-4.0.so.37 are associated with loading/startup, while MuseScore is associated with incorrect output/behaviour.
+The entity-search table identifies software applications and four coded problem states. Which named entities are associated with each problem state in the ten AppImage-search topics? AppImage is associated with loading/startup, unclear/unspecified, and recognition/detection states. PCSX2, libicuuc.so.76, and libwebkit2gtk-4.0.so.37 are associated with loading/startup, while MuseScore is associated with incorrect output/behaviour.
 
 
 ```
