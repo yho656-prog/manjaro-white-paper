@@ -4,7 +4,7 @@
 The Manjaro Third-Party Software category search and AppImage entity search each provide ten ranked forum topics covering software issues and related discussions. Which software applications are associated with the most frequently reported problem states, and how do these relationships differ between the two samples? Loading/startup appears in six category-search topics, while loading/startup and unclear/unspecified conditions each appear in four entity-search topics. AppImage is associated with several problem states across both samples. Section 1 examines loading/startup problems in the category search, Section 2 identifies the most common problem states in the entity search, and Section 3 examines the relationships between named software and coded problem states.
 > *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 
----
+
 
 ## 1. AppImage and PCSX2 are associated with loading/startup, while AppImage, DeLinuxCo, and GoldenDict are associated with unclear/unspecified conditions in the AppImage-search sample.
 
@@ -46,7 +46,7 @@ Third-Party Software Category Search/
 
 > **DIA1. Category-search entity-to-state logic tree. AppImage connects to four coded states. Each remaining named entity has one coded state, combined into a terminal label with a colon.**
 
----
+
 
 ## 2. AppImage and PCSX2 are associated with loading/startup, while AppImage, DeLinuxCo, and GoldenDict are associated with unclear/unspecified conditions in the AppImage-search sample.
 
@@ -68,7 +68,7 @@ The AppImage entity search collects ten forum topics covering software failures,
 
 > **TAB2. Ten AppImage entity-search topics ranked by replies, with named entities and supplied problem-state codes.**
 
----
+
 
 ## 3. In the AppImage-search sample, AppImage is associated with loading/startup, unclear/unspecified, and recognition/detection states, while PCSX2 and shared libraries are associated with loading/startup.
 
